@@ -12,3 +12,7 @@
 > 用 $battery-review-schematics 把我的电池草图重绘成可编辑 SVG，保留物种、标注与传输方向。
 
 ![空位跳迁原创示例](battery-review-schematics/assets/vacancy-hop.svg)
+
+### 四足机器人重绘示例
+
+![左侧为四足机器人参考图，右侧为保留侧前视角和关节结构的扁平化示意图](examples/quadruped-robot-comparison.png)
