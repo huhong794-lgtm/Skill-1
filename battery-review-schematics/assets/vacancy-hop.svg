@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170mm" height="65mm" viewBox="0 0 850 325" role="img" aria-labelledby="title desc">
+  <title id="title">Ion migration by a single vacancy hop</title>
+  <desc id="desc">Original conceptual diagram. In the same framework an ion hops left to a neighbouring vacant site. Its starting site becomes vacant. Particle numbers are preserved. Geometry is schematic.</desc>
+  <defs>
+    <g id="node"><circle r="9" fill="#a0acb6" stroke="#637381" stroke-width="1.1"/></g>
+    <g id="ion"><circle r="14" fill="#5295ab" stroke="#276378" stroke-width="1.7"/></g>
+    <g id="traced-ion"><circle r="14" fill="#dc9555" stroke="#82451f" stroke-width="1.7"/><circle r="3" fill="#653315"/></g>
+    <g id="vacancy"><circle r="14" fill="white" stroke="#435660" stroke-width="1.7" stroke-dasharray="4 3"/></g>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6"><path d="M0 0 6 3 0 6Z" fill="#7d461f"/></marker>
+    <g id="framework">
+      <g fill="none" stroke="#cad3d9" stroke-width="2.4">
+        <path d="M0 0H300 M0 116H300"/>
+        <path d="M0 0V116 M75 0V116 M150 0V116 M225 0V116 M300 0V116" stroke-dasharray="2 6" stroke-width="1.3"/>
+      </g>
+      <g>
+        <use xlink:href="#node" x="0"/><use xlink:href="#node" x="75"/><use xlink:href="#node" x="150"/><use xlink:href="#node" x="225"/><use xlink:href="#node" x="300"/>
+        <use xlink:href="#node" x="0" y="116"/><use xlink:href="#node" x="75" y="116"/><use xlink:href="#node" x="150" y="116"/><use xlink:href="#node" x="225" y="116"/><use xlink:href="#node" x="300" y="116"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="850" height="325" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#23333d">
+    <g id="headings" font-size="22">
+      <text x="34" y="40" font-weight="bold">a</text><text x="62" y="40">Before the hop</text>
+      <text x="452" y="40" font-weight="bold">b</text><text x="480" y="40">After the hop</text>
+    </g>
+    <g id="initial-state" transform="translate(74 88)">
+      <use xlink:href="#framework"/>
+      <g id="initial-occupancy" transform="translate(0 58)">
+        <use xlink:href="#ion"/><use xlink:href="#vacancy" x="75"/><use xlink:href="#traced-ion" x="150"/>
+        <use xlink:href="#ion" x="225"/><use xlink:href="#ion" x="300"/>
+      </g>
+      <path id="hop-direction" d="M139 42 Q112 16 85 41" stroke="#7d461f" stroke-width="2.6" fill="none" marker-end="url(#arrow)"/>
+    </g>
+    <g id="final-state" transform="translate(492 88)">
+      <use xlink:href="#framework"/>
+      <g id="final-occupancy" transform="translate(0 58)">
+        <use xlink:href="#ion"/><use xlink:href="#traced-ion" x="75"/><use xlink:href="#vacancy" x="150"/>
+        <use xlink:href="#ion" x="225"/><use xlink:href="#ion" x="300"/>
+      </g>
+    </g>
+    <g id="legend" font-size="18" transform="translate(0 266)">
+      <use xlink:href="#node" x="52"/><text x="72" y="6">Framework site</text>
+      <use xlink:href="#ion" x="254"/><text x="280" y="6">Mobile ion</text>
+      <use xlink:href="#traced-ion" x="431"/><text x="457" y="6">Tracked ion</text>
+      <use xlink:href="#vacancy" x="630"/><text x="656" y="6">Vacant site</text>
+    </g>
+    <text x="39" y="308" fill="#52616b" font-size="16">Conceptual site diagram, not to scale.</text>
+  </g>
+</svg>
